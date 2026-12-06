@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#2a1530"><meta name="description" content="CTRL + REGRET, an interactive NU Las Piñas campus story.">
+<title>CTRL + REGRET | An NU Las Piñas Story</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito:wght@600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script src="js/story.js" defer></script><script src="js/music.js" defer></script><script src="js/voices.js" defer></script><script src="js/sfx.js" defer></script><script src="js/app.js" defer></script>
+</head>
+<body class="loading">
+<div id="loader"><img src="assets/nu-crest.webp" alt=""><h2>CTRL + REGRET</h2><div class="ld-bar"><i id="ld-fill"></i></div><p id="ld-text">LOADING MUSIC &amp; ART… 0%</p></div><main id="app" class="app">
+<section id="title-screen" class="title-screen" aria-labelledby="game-title">
+<div class="title-cast" aria-hidden="true"><img src="assets/characters/marco/base.png" alt=""><img src="assets/characters/ezekiel/base.png" alt=""><img src="assets/characters/noah/base.png" alt=""><img src="assets/characters/jermaine/base.png" alt=""><img src="assets/characters/bong/base.png" alt=""></div>
+<div class="title-panel">
+<header class="title-brand"><img src="assets/nu-crest.webp" alt="National University crest"><span>NATIONAL UNIVERSITY<br><small>LAS PIÑAS</small></span></header>
+<p class="eyebrow">A CHOICE-BASED CAMPUS STORY</p><h1 id="game-title">CTRL <i>+</i><br><span>REGRET</span></h1><p class="title-tagline">Not every mistake has an undo button.</p>
+<div class="title-actions"><button id="play-button" class="primary-button">PLAY <span>›</span></button><button id="continue-button" class="quiet-button" hidden>CONTINUE</button><button id="title-settings" class="quiet-button">SETTINGS</button><button id="title-feedback" class="quiet-button">FEEDBACK</button></div>
+<div class="title-bottom"><span>CHAPTER I — CTRL + SEND</span><span>EST. 2026</span></div>
+</div></section>
+<section id="story-screen" class="story-screen" hidden aria-label="Story">
+<div id="scene-background" class="scene-background"></div><div class="scene-wash"></div>
+<div class="story-topbar"><button id="menu-button" class="icon-button" aria-label="Open menu">☰</button><div class="story-progress"><span id="progress-label" class="progress-label"></span><div class="progress-track"><i id="progress-bar"></i></div></div><button id="auto-button" class="icon-button txt" aria-label="Toggle autoplay">AUTO</button><button id="log-button" class="icon-button" aria-label="Open story log">≡</button></div>
+<div id="chapter-label" class="chapter-label"></div><div id="scene-location" class="scene-location"></div>
+<div id="characters" class="characters" aria-live="polite"></div><div id="scene-caption" class="scene-caption" aria-live="polite"></div>
+<div id="phone-layer" class="phone-layer" aria-hidden="true"></div>
+<div id="choice-panel" class="choice-panel" hidden></div>
+<div class="story-content"><div id="dialogue-panel" class="dialogue-panel" role="button" tabindex="0" aria-label="Continue dialogue"><div class="speaker-row"><span id="speaker-name" class="speaker-name">NARRATOR</span></div><p id="dialogue-text" class="dialogue-text"></p><span class="click-hint">▼</span><div class="dialogue-progress"><i id="dialogue-progress-fill"></i></div></div></div>
+</section>
+<div id="fader" class="fader"></div>
+<div id="overlay" class="overlay" hidden><section id="overlay-card" class="overlay-card" role="dialog" aria-modal="true" aria-labelledby="overlay-title"></section></div><div id="toast" class="toast" role="status" aria-live="polite"></div></main></body></html>
